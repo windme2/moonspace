@@ -34,7 +34,7 @@ export default function ConsultModal({ children }: { children: React.ReactNode }
           {/* Left Column: Image/Visual */}
           <div className="hidden md:block relative h-full bg-muted">
             <img 
-              src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" 
+              src="/assets/image-1.webp" 
               alt="Beautiful Japandi Interior" 
               className="absolute inset-0 w-full h-full object-cover"
             />

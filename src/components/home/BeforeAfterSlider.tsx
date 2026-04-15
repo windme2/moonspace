@@ -1,12 +1,20 @@
 import React, { useState, useRef } from "react";
 import { GripVertical } from "lucide-react";
 
-export default function BeforeAfterSlider({ beforeImage, afterImage }) {
+interface BeforeAfterSliderProps {
+  beforeImage: string;
+  afterImage: string;
+}
+
+export default function BeforeAfterSlider({
+  beforeImage,
+  afterImage,
+}: BeforeAfterSliderProps) {
   const [position, setPosition] = useState(50);
-  const containerRef = useRef(null);
+  const containerRef = useRef<HTMLDivElement>(null);
   const isDragging = useRef(false);
 
-  const handleMove = (clientX) => {
+  const handleMove = (clientX: number) => {
     if (!containerRef.current) return;
     const rect = containerRef.current.getBoundingClientRect();
     const x = clientX - rect.left;
@@ -22,13 +30,13 @@ export default function BeforeAfterSlider({ beforeImage, afterImage }) {
     isDragging.current = false;
   };
 
-  const handleMouseMove = (e) => {
+  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
     if (isDragging.current) {
       handleMove(e.clientX);
     }
   };
 
-  const handleTouchMove = (e) => {
+  const handleTouchMove = (e: React.TouchEvent<HTMLDivElement>) => {
     handleMove(e.touches[0].clientX);
   };
 

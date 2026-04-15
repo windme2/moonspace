@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import ConsultModal from "@/components/layout/ConsultModal";
+import { heroData } from "../../data/content";
 
 export default function Hero() {
   return (
@@ -14,20 +15,18 @@ export default function Hero() {
         {/* Photo right half */}
         <div className="hidden md:flex flex-col items-center justify-center w-1/2 h-[80%] my-auto relative flex-shrink-0 p-6 pb-16">
           <img
-            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80"
+            src={heroData.image}
             alt="Japandi living room"
             fetchPriority="high"
             decoding="async"
-            className="w-full h-full object-cover object-center rounded-3xl"
+            className="w-full h-full object-cover object-center rounded-[2rem] shadow-2xl"
           />
-          {/* soft blend edge */}
-          <div className="absolute inset-y-6 left-6 bottom-16 w-20 bg-gradient-to-r from-background to-transparent rounded-l-3xl" />
         </div>
 
         {/* Mobile: full blurred bg */}
         <div className="md:hidden absolute inset-0 h-[80%] my-auto pb-16">
           <img
-            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80"
+            src={heroData.image}
             alt="Japandi living room"
             fetchPriority="high"
             decoding="async"
@@ -46,7 +45,7 @@ export default function Hero() {
             transition={{ duration: 0.6 }}
             className="text-primary font-heading font-semibold text-sm tracking-widest uppercase mb-4"
           >
-            Living Better, Together
+            {heroData.tag}
           </motion.p>
 
           <motion.h1
@@ -55,11 +54,11 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="font-heading text-4xl md:text-6xl font-800 leading-tight text-foreground mb-6"
           >
-            Design Joy Into
+            {heroData.title_part1}
             <br />
-            <span className="text-primary">Every Corner</span>
+            <span className="text-primary">{heroData.highlight}</span>
             <br />
-            of Your Home
+            {heroData.title_part2}
           </motion.h1>
 
           <motion.p
@@ -68,8 +67,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="text-muted-foreground font-body text-lg leading-relaxed mb-8 max-w-md"
           >
-            We believe a beautiful home is the foundation of a beautiful life.
-            Let's build a space that truly understands you.
+            {heroData.description}
           </motion.p>
 
           <motion.div
@@ -83,20 +81,20 @@ export default function Hero() {
                 size="lg"
                 className="rounded-full px-8 py-6 text-base font-heading font-semibold gap-2 group"
               >
-                Get a Free Design Consult
+                {heroData.primaryButton}
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </Button>
             </ConsultModal>
             <Button
               variant="outline"
               size="lg"
-              className="rounded-full px-8 py-6 text-base font-heading font-semibold"
+              className="rounded-full px-8 py-6 text-base font-heading font-semibold hover:bg-primary hover:text-primary-foreground hover:border-primary transition-colors"
               onClick={() => {
                 const processSection = document.getElementById("process");
                 processSection?.scrollIntoView({ behavior: "smooth" });
               }}
             >
-              View Our Work
+              {heroData.secondaryButton}
             </Button>
           </motion.div>
 
@@ -107,11 +105,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.75 }}
             className="mt-12 flex gap-8"
           >
-            {[
-              { value: "150+", label: "Homes Transformed" },
-              { value: "98%", label: "Satisfaction" },
-              { value: "5 Yrs", label: "Experience" },
-            ].map((stat) => (
+            {heroData.stats.map((stat) => (
               <div key={stat.label}>
                 <p className="font-heading font-bold text-2xl text-foreground">
                   {stat.value}

@@ -1,4 +1,11 @@
-import { Leaf, Palette, Home, MessageCircle, PenTool, Package } from "lucide-react";
+import {
+  Leaf,
+  Palette,
+  Home,
+  MessageCircle,
+  PenTool,
+  Package,
+} from "lucide-react";
 
 export const philosophyValues = [
   {
@@ -22,19 +29,22 @@ export const processSteps = [
   {
     number: "01",
     title: "Discovery & Vision",
-    description: "We start by understanding your lifestyle, taste, and the unique challenges of your space.",
+    description:
+      "We start by understanding your lifestyle, taste, and the unique challenges of your space.",
     icon: MessageCircle,
   },
   {
     number: "02",
     title: "Concept & Design",
-    description: "Our team crafts a cohesive design language with 3D renders, material boards, and layouts.",
+    description:
+      "Our team crafts a cohesive design language with 3D renders, material boards, and layouts.",
     icon: PenTool,
   },
   {
     number: "03",
     title: "Procurement & Styling",
-    description: "We handle the sourcing of bespoke furniture and curate the final styling down to the accessories.",
+    description:
+      "We handle the sourcing of bespoke furniture and curate the final styling down to the accessories.",
     icon: Package,
   },
 ];
@@ -61,64 +71,222 @@ export const faqs = [
 export const clientStories = [
   {
     id: 1,
-    client: "Saranya & Krit",
+    client: "Pornthip K.",
     location: "Sukhumvit Penthouse",
-    quote: "Moonspace didn't just decorate our home; they changed how we live in it. The calm and warmth they brought in is something we feel the moment we walk through the door.",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop",
+    quote:
+      "Moonspace didn't just decorate our home; they changed how we live in it. The calm and warmth they brought in is something we feel the moment we walk through the door.",
+    image: "/assets/client-1.webp",
   },
   {
     id: 2,
-    client: "Ploy T.",
+    client: "Tada P.",
     location: "Ari Townhouse",
-    quote: "The attention to detail is what sets them apart. From the texture of the linen to the tone of the oak, every single element was chosen with such intention.",
-    image: "https://images.unsplash.com/photo-1557862921-37829c790f19?q=80&w=1200&auto=format&fit=crop",
+    quote:
+      "The attention to detail is what sets them apart. From the texture of the linen to the tone of the oak, every single element was chosen with such intention.",
+    image: "/assets/client-2.webp",
   },
   {
     id: 3,
-    client: "Nichaphat S.",
+    client: "Nicha S.",
     location: "Nonthaburi Home",
-    quote: "We wanted a home that felt like a sanctuary away from the chaos of Bangkok. The team at Moonspace delivered exactly that. The 3D renders were exactly what we got.",
-    image: "https://images.unsplash.com/photo-1758876019673-704b039d405c?q=80&w=1200&auto=format&fit=crop",
+    quote:
+      "We wanted a home that felt like a sanctuary away from the chaos of Bangkok. The team at Moonspace delivered exactly that. The 3D renders were exactly what we got.",
+    image: "/assets/client-3.webp",
   },
 ];
 
 export const socialImages = [
-  "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=400&q=80",
-  "https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=400&q=80",
-  "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=400&q=80",
-  "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=400&q=80",
-  "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=400&q=80"
+  "/assets/social-1.webp",
+  "/assets/social-2.webp",
+  "/assets/social-3.webp",
+  "/assets/social-4.webp",
+  "/assets/social-5.webp",
 ];
 
 export const categories = [
   { id: "room", label: "Room Design" },
   { id: "furniture", label: "Furniture" },
   { id: "outdoor", label: "Outdoor" },
-  { id: "accessories", label: "Accessories" },
+  { id: "decoration", label: "Decoration" },
 ];
 
 export const categoryLabel = [
   "Room Design",
   "Furniture",
   "Outdoor",
-  "Accessories"
+  "Decoration",
 ];
 
 export const items = [
-    { id: 1, category: "room", title: "The Restful Bedroom", description: "Designed for true rest", image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=800&auto=format&fit=crop" },
-    { id: 2, category: "room", title: "The Living Room Sanctuary", description: "A space where everyone belongs", image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=800&auto=format&fit=crop" },
-    { id: 3, category: "room", title: "The Focus Studio", description: "A home office designed to spark clarity", image: "https://images.unsplash.com/photo-1600566753086-00f18efc2291?q=80&w=800&auto=format&fit=crop" },
-    { id: 4, category: "furniture", title: "Ergonomic Oak Chair", description: "Crafted to support your posture", image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop" },
-    { id: 5, category: "furniture", title: "Minimal Coffee Table", description: "Rounded edges and solid oak", image: "https://images.unsplash.com/photo-1600210491369-0eea31ac3bcfa?q=80&w=800&auto=format&fit=crop" },
-    { id: 6, category: "furniture", title: "Low Platform Bed", description: "Japanese-inspired low profile", image: "https://images.unsplash.com/photo-1600566753190-17326c073ecb?q=80&w=800&auto=format&fit=crop" },
-    { id: 7, category: "furniture", title: "Open Wall Shelf", description: "A floating shelf that doubles as art", image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=800&auto=format&fit=crop" },
-    { id: 8, category: "furniture", title: "Linen Tripod Floor Lamp", description: "Solid oak tripod base", image: "https://images.unsplash.com/photo-1600585154526-990dced4e5f9?q=80&w=800&auto=format&fit=crop" },
-    { id: 9, category: "furniture", title: "Oak Round Side Table", description: "A slim accent table", image: "https://images.unsplash.com/photo-1600122976589-98ee3151ebc5?q=80&w=800&auto=format&fit=crop" },
-    { id: 10, category: "outdoor", title: "Teak Terrace Collection", description: "Bring the Japandi spirit outside", image: "https://images.unsplash.com/photo-1600210492493-0946911123ea?q=80&w=800&auto=format&fit=crop" },
-    { id: 12, category: "outdoor", title: "Rattan Hanging Lantern", description: "A woven rattan lantern", image: "https://images.unsplash.com/photo-1600607687644-ac4f0eb6b4cc?q=80&w=800&auto=format&fit=crop" },
-    { id: 13, category: "outdoor", title: "Concrete Garden Stool", description: "A versatile stone stool", image: "https://images.unsplash.com/photo-1600566752229-250882e7bccc?q=80&w=800&auto=format&fit=crop" },
-    { id: 11, category: "accessories", title: "Wabi-Sabi Ceramic Set", description: "Handcrafted matte clay vases", image: "https://images.unsplash.com/photo-1600585153282-38d5dbdc95ff?q=80&w=800&auto=format&fit=crop" },
-    { id: 14, category: "accessories", title: "Woven Jute Floor Cushion", description: "A grounding meditation cushion", image: "https://images.unsplash.com/photo-1600210491295-8e7c06ebccc1?q=80&w=800&auto=format&fit=crop" },
-    { id: 15, category: "accessories", title: "Rattan Wall Art Panel", description: "A handwoven circular rattan panel", image: "https://images.unsplash.com/photo-1600566753095-26db12c222ff?q=80&w=800&auto=format&fit=crop" },
-    { id: 16, category: "accessories", title: "Oat Linen Throw", description: "Soft, breathable, and endlessly cozy", image: "https://images.unsplash.com/photo-1600585154526-990dced4e5f9?q=80&w=800&auto=format&fit=crop" },
+  {
+    id: 1,
+    category: "room",
+    title: "The Restful Bedroom",
+    description: "Designed for true rest",
+    image: "/assets/room-1.webp",
+  },
+  {
+    id: 2,
+    category: "room",
+    title: "The Living Room Sanctuary",
+    description: "A space where everyone belongs",
+    image: "/assets/room-2.webp",
+  },
+  {
+    id: 3,
+    category: "room",
+    title: "The Focus Studio",
+    description: "A home office designed to spark clarity",
+    image: "/assets/room-3.webp",
+  },
+  {
+    id: 4,
+    category: "furniture",
+    title: "Ergonomic Oak Chair",
+    description: "Crafted to support your posture",
+    image: "/assets/furniture-1.webp",
+  },
+  {
+    id: 5,
+    category: "furniture",
+    title: "Minimal Table",
+    description: "Rounded edges and solid oak",
+    image: "/assets/furniture-2.webp",
+  },
+  {
+    id: 6,
+    category: "furniture",
+    title: "Low Platform Bed",
+    description: "Japanese-inspired low profile",
+    image: "/assets/furniture-3.webp",
+  },
+  {
+    id: 7,
+    category: "furniture",
+    title: "Open Wall Shelf",
+    description: "A floating shelf that doubles as art",
+    image: "/assets/furniture-4.webp",
+  },
+  {
+    id: 8,
+    category: "furniture",
+    title: "Linen Tripod Floor Lamp",
+    description: "Solid oak tripod base",
+    image: "/assets/furniture-5.webp",
+  },
+  {
+    id: 9,
+    category: "furniture",
+    title: "Oak Round Side Table",
+    description: "A slim accent table",
+    image: "/assets/furniture-6.webp",
+  },
+  {
+    id: 10,
+    category: "outdoor",
+    title: "Teak Terrace Collection",
+    description: "Bring the Japandi spirit outside",
+    image: "/assets/outdoor-1.webp",
+  },
+  {
+    id: 11,
+    category: "outdoor",
+    title: "Rattan Hanging Lantern",
+    description: "A woven rattan lantern",
+    image: "/assets/outdoor-2.webp",
+  },
+  {
+    id: 12,
+    category: "outdoor",
+    title: "Concrete Garden Stool",
+    description: "A versatile stone stool",
+    image: "/assets/outdoor-3.webp",
+  },
+  {
+    id: 13,
+    category: "decoration",
+    title: "Rattan Storage Basket",
+    description: "Handwoven natural fiber basket",
+    image: "/assets/decoration-1.webp",
+  },
+  {
+    id: 14,
+    category: "decoration",
+    title: "Abstract Canvas Art",
+    description: "Textured beige and cream tones",
+    image: "/assets/decoration-2.webp",
+  },
+  {
+    id: 15,
+    category: "decoration",
+    title: "Dried Pampas Grass",
+    description: "Soft natural accent",
+    image: "/assets/decoration-3.webp",
+  },
+  {
+    id: 16,
+    category: "decoration",
+    title: "Minimalist Wall Clock",
+    description: "Silent movement in natural wood",
+    image: "/assets/decoration-4.webp",
+  },
+  {
+    id: 17,
+    category: "decoration",
+    title: "Oat Linen Throw",
+    description: "Soft, breathable, and endlessly cozy",
+    image: "/assets/decoration-5.webp",
+  },
+  {
+    id: 18,
+    category: "decoration",
+    title: "Scented Soy Candle",
+    description: "Hinoki wood and bergamot",
+    image: "/assets/decoration-6.webp",
+  },
 ];
+
+export const heroData = {
+  tag: "Living Better, Together",
+  title_part1: "Design Joy Into",
+  highlight: "Every Corner",
+  title_part2: "of Your Home",
+  description:
+    "We believe a beautiful home is the foundation of a beautiful life. Let's build a space that truly understands you.",
+  primaryButton: "Get a Free Design Consult",
+  secondaryButton: "View Our Work",
+  stats: [
+    { value: "150+", label: "Homes Transformed" },
+    { value: "98%", label: "Satisfaction" },
+    { value: "5 Yrs", label: "Experience" },
+  ],
+  image: "/assets/hero.webp",
+};
+
+export const transformationsData = {
+  title: "Modern Minimalist Studio",
+  description:
+    "We completely reimagined this 35 sqm studio, focusing on smart storage and natural light. The result is a clean, airy space that feels twice as large.",
+  features: [
+    "Custom built-in wardrobes",
+    "Space-saving multi-functional furniture",
+    "Warm oak and matte white palette",
+  ],
+  beforeImage: "/assets/transformation-before.webp",
+  afterImage: "/assets/transformation-after.webp",
+};
+
+export const aboutUsData = {
+  tag: "Meet The Studio",
+  title: "Designing spaces that feel like",
+  highlight: "home",
+  paragraphs: [
+    "We founded this studio to bridge the gap between magazine-ready aesthetics and real-world functionality. We believe a truly beautiful home should do more than look good, it must work effortlessly for the people living inside it.",
+    "Our mission is to blend the mindful serenity of Japandi design with the necessities of daily life. To us, your home isn’t just a showcase; it is a personal sanctuary crafted to actively support your wellbeing and peace of mind.",
+    "From compact 30sqm city condos to expansive family residences, we bring the same obsession for natural materials and meticulous, personalized attention to every single corner of your space.",
+  ],
+  image: {
+    src: "/assets/about-us-1.webp",
+    alt: "Moonspace Founder working on design",
+  },
+};
